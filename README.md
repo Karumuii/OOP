@@ -14,9 +14,9 @@ Class exercises for an OOP course in Java (NetBeans project — `nbproject/`, `b
 | `src/sixthMeeth6/` | **Encapsulation & Getters/Setters** — `private` fields accessed through read/write methods (`Bank`), plus validation inside setters (`Student.setGrade()` checks 0–100). | pp. 37–46 |
 | `src/seventhdiscusiion7/` | **Polymorphism (Upcasting) & Abstract Classes** — an abstract parent `Classification` with abstract methods, instantiated through a `Population` reference. | p. 48 |
 | `src/eightdiscusion8/` | **Abstract Classes (applied)** — abstract `Bank` with a parameterized constructor and abstract `ModeOfPayment()`, implemented by `BDO`, `Gcash`, `CreditCard`. | pp. 48–54 |
-| `src/FinalsFirstMeet1/` | **Inheritance & `super`** — `Student extends Persons`, passing values up with `super(...)` and extending behavior with `super.display()`. | pp. 55–61 |
-| `src/FinalsSecondMeet2/` | **Inheritance + Encapsulation (project)** — a water delivery ordering system: private fields with getters/setters, a parent `WaterOrder`, and a child `DeliveryOrder` extending its behavior. | pp. 55–61 & 37–46 |
-| `src/FinalsThirdMeet3/` | **Method Overriding (`@Override`)** — an `Employee` hierarchy where `FullTime` and `PartTime` each override `CalculateSalary()`. | pp. 63–68 |
+| `src/FinalsFirstMeet1/` | **Inheritance** — `Student extends Persons`, passing values up with `super(...)` and extending behavior with `super.display()`. | pp. 55–61 |
+| `src/FinalsSecondMeet2/` | **Inheritance (project)** — a water delivery ordering system built on inheritance: a parent `WaterOrder` class and a child `DeliveryOrder` extending its behavior. | pp. 55–61 |
+| `src/FinalsThirdMeet3/` | **Polymorphism** — method overriding in an `Employee` hierarchy, where `FullTime` and `PartTime` each override `CalculateSalary()`. | pp. 63–68 |
 | `src/FinalsFourthMeet4/` | **File Handling** — creating, writing to, and reading back a text file (`File`, `FileWriter`, `Scanner`), per page 76 of the Coursepack. | pp. 74–78 |
 
 ## Related files
